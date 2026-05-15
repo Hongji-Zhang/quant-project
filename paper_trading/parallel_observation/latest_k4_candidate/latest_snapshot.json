@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-05-14T21:40:52",
+  "total_asset": 500000.0,
+  "cash_before": 500000.0,
+  "cash_after": 96013.04,
+  "invested_before": 0.0,
+  "invested_after": 403076.0,
+  "total_equity": 499089.04,
+  "n_buys": 4,
+  "n_sells": 0,
+  "buy_amount": 403076.0,
+  "sell_amount": 0.0,
+  "total_cost": 910.96,
+  "holdings_before": "{}",
+  "holdings_after": "{\"CMB\": 900, \"HIK\": 3500, \"GREE\": 3000, \"MUYUAN\": 2800}",
+  "n_stocks_held": 4,
+  "kmax": 4,
+  "objective": -0.025987,
+  "expected_return": 0.000184,
+  "risk": 0.010267,
+  "metadata": {
+    "data_file": "fetched_data.xlsx",
+    "price_source": "prices.json",
+    "price_date": "2026-05-12",
+    "n_candidates": 29,
+    "n_prices": 29,
+    "n_trading_days": 1233
+  }
+}

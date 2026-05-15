@@ -1,0 +1,83 @@
+{
+  "timestamp": "2026-05-14T17:38:30.018402",
+  "kmax": 4,
+  "n_windows": 57,
+  "n_feasible": 55,
+  "mu_audit": {
+    "n_windows": 55,
+    "regression": {
+      "intercept": -0.00630496,
+      "slope": 4.43014059,
+      "r_squared": 0.025103
+    },
+    "information_coefficient": {
+      "ic": 0.165801,
+      "ic_t_statistic": 1.224,
+      "ic_pvalue": 0.22637
+    },
+    "prediction_error": {
+      "mean_bias": 0.00087379,
+      "mae": 0.03061583,
+      "rmse": 0.04065993
+    },
+    "hit_rate": 0.5818,
+    "verdict": "μ predictive power weak or negative"
+  },
+  "sig_audit": {
+    "sharpe_ratio": {
+      "monthly": 0.071948,
+      "annualized": 0.2492,
+      "standard_error": 0.474298
+    },
+    "probabilistic_sharpe_ratio": {
+      "psr": 0.7004,
+      "interpretation": "P(SR > 0)"
+    },
+    "deflated_sharpe_ratio": {
+      "dsr": -0.5405,
+      "haircut_factor": 1.6651,
+      "n_trials_penalized": 4,
+      "verdict": "not significant (DSR=-0.541 < 1.315)"
+    },
+    "required_sharpe_95pct": 1.3147,
+    "n_months": 55,
+    "n_years": 4.6
+  },
+  "bias_audit": {
+    "total_windows": 57,
+    "feasible_windows": 55,
+    "feasibility_rate": 0.9649,
+    "negative_return_rate": 0.4182,
+    "position_concentration": {
+      "ABC": 38,
+      "CSEC": 28,
+      "NAURA": 25,
+      "YANGTZE": 19,
+      "COSCO": 18
+    },
+    "average_turnover": 0.2911,
+    "cost_to_trade_ratio": 1.0,
+    "issues": [],
+    "warnings": [],
+    "verdict": "clean"
+  },
+  "bench_audit": {
+    "equal_weight": {
+      "strategy_cumulative_return": 0.109872,
+      "equal_weight_cumulative_return": -0.077518,
+      "excess_return": 0.18739,
+      "monthly_alpha": 0.00274915,
+      "alpha_t_statistic": 0.2683,
+      "win_rate_vs_ew": 0.6111,
+      "n_periods": 54,
+      "verdict": "strategy beats EW"
+    },
+    "csi300": {
+      "strategy_cumulative_return": 0.109872,
+      "csi300_cumulative_return": 0.003476,
+      "excess_return_vs_csi300": 0.106396,
+      "monthly_alpha_vs_csi300": 0.00272789,
+      "verdict": "strategy beats CSI300"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-05-12T18:09:45",
+  "total_asset": 500000.0,
+  "cash_before": 500000.0,
+  "cash_after": 95623.21,
+  "invested_before": 0.0,
+  "invested_after": 403464.0,
+  "total_equity": 499087.21,
+  "n_buys": 5,
+  "n_sells": 0,
+  "buy_amount": 403464.0,
+  "sell_amount": 0.0,
+  "total_cost": 912.79,
+  "holdings_before": "{}",
+  "holdings_after": "{\"LUXSHARE\": 1300, \"GREE\": 400, \"IFLYTEK\": 1900, \"MUYUAN\": 2100, \"VANKE\": 24400}",
+  "n_stocks_held": 5,
+  "kmax": 5,
+  "objective": -0.010707,
+  "expected_return": 0.000316,
+  "risk": 0.012625,
+  "metadata": {
+    "data_file": "fetched_data.xlsx",
+    "price_source": "prices.json",
+    "price_date": "2026-05-12",
+    "n_candidates": 29,
+    "n_prices": 29,
+    "n_trading_days": 1233
+  }
+}

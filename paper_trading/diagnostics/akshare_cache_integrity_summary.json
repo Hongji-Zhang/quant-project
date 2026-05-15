@@ -1,0 +1,661 @@
+[
+  {
+    "ticker": "WLY",
+    "code": "000858",
+    "name": "wly",
+    "status": "WARN",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-06",
+    "raw_date_max": "2026-05-12",
+    "qfq_date_min": "2021-04-06",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1234,
+    "qfq_days": 1233,
+    "issues": [
+      "raw-only:1"
+    ],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 1,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "LZJ",
+    "code": "000568",
+    "name": "lzj",
+    "status": "WARN",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-06",
+    "raw_date_max": "2026-05-12",
+    "qfq_date_min": "2021-04-06",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1234,
+    "qfq_days": 1233,
+    "issues": [
+      "raw-only:1"
+    ],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 1,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "FJ",
+    "code": "600809",
+    "name": "fj",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-08",
+    "raw_date_max": "2026-05-12",
+    "qfq_date_min": "2021-04-08",
+    "qfq_date_max": "2026-05-12",
+    "raw_days": 1232,
+    "qfq_days": 1232,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "PAB",
+    "code": "000001",
+    "name": "pab",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-06",
+    "raw_date_max": "2026-05-12",
+    "qfq_date_min": "2021-04-06",
+    "qfq_date_max": "2026-05-12",
+    "raw_days": 1234,
+    "qfq_days": 1234,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "CMB",
+    "code": "600036",
+    "name": "cmb",
+    "status": "WARN",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-06",
+    "raw_date_max": "2026-05-12",
+    "qfq_date_min": "2021-04-06",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1234,
+    "qfq_days": 1233,
+    "issues": [
+      "raw-only:1"
+    ],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 1,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "ABC",
+    "code": "601288",
+    "name": "abc",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-06",
+    "raw_date_max": "2026-05-11",
+    "qfq_date_min": "2021-04-06",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1233,
+    "qfq_days": 1233,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "PINGAN",
+    "code": "601318",
+    "name": "pingan",
+    "status": "WARN",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-08",
+    "raw_date_max": "2026-05-12",
+    "qfq_date_min": "2021-04-08",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1232,
+    "qfq_days": 1231,
+    "issues": [
+      "raw-only:1"
+    ],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 1,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "CITICS",
+    "code": "600030",
+    "name": "citics",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-08",
+    "raw_date_max": "2026-05-11",
+    "qfq_date_min": "2021-04-08",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1231,
+    "qfq_days": 1231,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "CIB",
+    "code": "601166",
+    "name": "cib",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-08",
+    "raw_date_max": "2026-05-11",
+    "qfq_date_min": "2021-04-08",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1231,
+    "qfq_days": 1231,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "HIK",
+    "code": "002415",
+    "name": "hik",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-06",
+    "raw_date_max": "2026-05-11",
+    "qfq_date_min": "2021-04-06",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1233,
+    "qfq_days": 1233,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "BOE",
+    "code": "000725",
+    "name": "boe",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-06",
+    "raw_date_max": "2026-05-11",
+    "qfq_date_min": "2021-04-06",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1233,
+    "qfq_days": 1233,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "LUXSHARE",
+    "code": "002475",
+    "name": "luxshare",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-06",
+    "raw_date_max": "2026-05-11",
+    "qfq_date_min": "2021-04-06",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1233,
+    "qfq_days": 1233,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "BYD",
+    "code": "002594",
+    "name": "byd",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-06",
+    "raw_date_max": "2026-05-11",
+    "qfq_date_min": "2021-04-06",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1233,
+    "qfq_days": 1233,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "CATL",
+    "code": "300750",
+    "name": "catl",
+    "status": "WARN",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-06",
+    "raw_date_max": "2026-05-11",
+    "qfq_date_min": "2021-04-06",
+    "qfq_date_max": "2026-05-12",
+    "raw_days": 1233,
+    "qfq_days": 1234,
+    "issues": [
+      "qfq-only:1"
+    ],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 1
+  },
+  {
+    "ticker": "MIDEA",
+    "code": "000333",
+    "name": "midea",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-08",
+    "raw_date_max": "2026-05-11",
+    "qfq_date_min": "2021-04-08",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1231,
+    "qfq_days": 1231,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "GREE",
+    "code": "000651",
+    "name": "gree",
+    "status": "WARN",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-08",
+    "raw_date_max": "2026-05-12",
+    "qfq_date_min": "2021-04-08",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1232,
+    "qfq_days": 1231,
+    "issues": [
+      "raw-only:1"
+    ],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 1,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "NAURA",
+    "code": "002371",
+    "name": "naura",
+    "status": "WARN",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-08",
+    "raw_date_max": "2026-05-12",
+    "qfq_date_min": "2021-04-08",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1232,
+    "qfq_days": 1231,
+    "issues": [
+      "raw-only:1"
+    ],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 1,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "IFLYTEK",
+    "code": "002230",
+    "name": "iflytek",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-08",
+    "raw_date_max": "2026-05-11",
+    "qfq_date_min": "2021-04-08",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1231,
+    "qfq_days": 1231,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "LONGI",
+    "code": "601012",
+    "name": "longi",
+    "status": "WARN",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-06",
+    "raw_date_max": "2026-05-11",
+    "qfq_date_min": "2021-04-06",
+    "qfq_date_max": "2026-05-12",
+    "raw_days": 1233,
+    "qfq_days": 1234,
+    "issues": [
+      "qfq-only:1"
+    ],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 1
+  },
+  {
+    "ticker": "ZIJIN",
+    "code": "601899",
+    "name": "zijin",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-06",
+    "raw_date_max": "2026-05-11",
+    "qfq_date_min": "2021-04-06",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1233,
+    "qfq_days": 1233,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "SINOPEC",
+    "code": "600028",
+    "name": "sinopec",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-08",
+    "raw_date_max": "2026-05-12",
+    "qfq_date_min": "2021-04-08",
+    "qfq_date_max": "2026-05-12",
+    "raw_days": 1232,
+    "qfq_days": 1232,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "CSEC",
+    "code": "601088",
+    "name": "csec",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-08",
+    "raw_date_max": "2026-05-12",
+    "qfq_date_min": "2021-04-08",
+    "qfq_date_max": "2026-05-12",
+    "raw_days": 1222,
+    "qfq_days": 1222,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "YANGTZE",
+    "code": "600900",
+    "name": "yangtze",
+    "status": "WARN",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-08",
+    "raw_date_max": "2026-05-12",
+    "qfq_date_min": "2021-04-08",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1221,
+    "qfq_days": 1231,
+    "issues": [
+      "raw-only:1",
+      "qfq-only:11"
+    ],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 1,
+    "qfq_only_dates": 11
+  },
+  {
+    "ticker": "HENGRUI",
+    "code": "600276",
+    "name": "hengrui",
+    "status": "WARN",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-06",
+    "raw_date_max": "2026-05-11",
+    "qfq_date_min": "2021-04-06",
+    "qfq_date_max": "2026-05-12",
+    "raw_days": 1233,
+    "qfq_days": 1234,
+    "issues": [
+      "qfq-only:1"
+    ],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 1
+  },
+  {
+    "ticker": "MINDRAY",
+    "code": "300760",
+    "name": "mindray",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-06",
+    "raw_date_max": "2026-05-11",
+    "qfq_date_min": "2021-04-06",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1233,
+    "qfq_days": 1233,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "MUYUAN",
+    "code": "002714",
+    "name": "muyuan",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-08",
+    "raw_date_max": "2026-05-11",
+    "qfq_date_min": "2021-04-08",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1231,
+    "qfq_days": 1231,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "SFEX",
+    "code": "002352",
+    "name": "sfex",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-08",
+    "raw_date_max": "2026-05-11",
+    "qfq_date_min": "2021-04-08",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1231,
+    "qfq_days": 1231,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "VANKE",
+    "code": "000002",
+    "name": "vanke",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-08",
+    "raw_date_max": "2026-05-11",
+    "qfq_date_min": "2021-04-08",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1231,
+    "qfq_days": 1231,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  },
+  {
+    "ticker": "COSCO",
+    "code": "601919",
+    "name": "cosco",
+    "status": "PASS",
+    "raw_exists": true,
+    "qfq_exists": true,
+    "raw_date_min": "2021-04-08",
+    "raw_date_max": "2026-05-11",
+    "qfq_date_min": "2021-04-08",
+    "qfq_date_max": "2026-05-11",
+    "raw_days": 1231,
+    "qfq_days": 1231,
+    "issues": [],
+    "execution_prices": [
+      "close",
+      "next_open",
+      "vwap"
+    ],
+    "raw_only_dates": 0,
+    "qfq_only_dates": 0
+  }
+]

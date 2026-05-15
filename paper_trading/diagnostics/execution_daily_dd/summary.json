@@ -1,0 +1,46 @@
+{
+  "date": "2026-05-14",
+  "window": "2023-2025",
+  "kmax": 4,
+  "execution_prices": {
+    "close": {
+      "final_equity": 670420.93,
+      "total_return": 0.3408,
+      "cagr": 0.1027,
+      "sharpe_ratio": 0.9911,
+      "max_drawdown": 0.0984,
+      "daily_max_drawdown": 0.1513,
+      "daily_nav_points": 727,
+      "total_trades": 109,
+      "n_feasible": 36,
+      "total_cost": 13431.07,
+      "ratio": 1.53760162601626
+    },
+    "next_open": {
+      "final_equity": 691877.14,
+      "total_return": 0.3838,
+      "cagr": 0.1143,
+      "sharpe_ratio": 1.0073,
+      "max_drawdown": 0.1166,
+      "daily_max_drawdown": 0.1574,
+      "daily_nav_points": 727,
+      "total_trades": 114,
+      "n_feasible": 36,
+      "total_cost": 13049.41,
+      "ratio": 1.3499142367066896
+    },
+    "vwap": {
+      "final_equity": 691543.15,
+      "total_return": 0.3831,
+      "cagr": 0.1142,
+      "sharpe_ratio": 1.0476,
+      "max_drawdown": 0.0885,
+      "daily_max_drawdown": 0.1554,
+      "daily_nav_points": 727,
+      "total_trades": 110,
+      "n_feasible": 36,
+      "total_cost": 12337.9,
+      "ratio": 1.7559322033898308
+    }
+  }
+}

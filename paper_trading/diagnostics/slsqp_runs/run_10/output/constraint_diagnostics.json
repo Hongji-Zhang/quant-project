@@ -1,0 +1,536 @@
+{
+  "status": "feasible",
+  "timestamp": "2026-05-14 19:46:50",
+  "pool": {
+    "n_candidates": 29,
+    "n_tradeable": 29,
+    "n_filtered": 0,
+    "filtered": {},
+    "n_vs_kmax_ok": true,
+    "n_lt_2": false,
+    "summary": "候选 29 只, 可交易 29 只, 被过滤 0 只"
+  },
+  "weight_math": {
+    "kmax": 4,
+    "weight_lower": 0.03,
+    "weight_upper": 0.25,
+    "kmax_times_upper": 1.0,
+    "kmax_upper_lt_1": false,
+    "required_min_positions": 4,
+    "required_min_positions_gt_kmax": false,
+    "lower_bound_conflict_at_min_positions": false,
+    "feasible_k_exists": true,
+    "best_feasible_k": 4,
+    "k1_special_case_note": "optimizer allows k=1 without upper bound; multi-stock (k≥2) requires U ≥ 1/KMAX",
+    "min_invested_ratio": 0.0,
+    "min_invested_ratio_enabled": false,
+    "min_invested_vs_kmax_upper_ok": true,
+    "required_positions_for_min_invested": 0,
+    "target_return_mode": "manual",
+    "target_return": 0.0,
+    "target_return_quantile": null,
+    "target_return_floor": null,
+    "target_return_cap": null,
+    "mu_final_summary": null,
+    "messages": [],
+    "summary": "KMAX=4, L=3%, U=25%, KMAX×U=100%, ceil(1/U)=4 ≤ KMAX (ok)"
+  },
+  "single_stock": {
+    "per_stock": [
+      {
+        "ticker": "WLY",
+        "max_drawdown": -0.2875,
+        "drawdown_ok": false,
+        "one_lot_cost": 9085.0,
+        "min_lots_for_weight_lower": 2,
+        "max_buyable_lots": 55,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "LZJ",
+        "max_drawdown": -0.3163,
+        "drawdown_ok": false,
+        "one_lot_cost": 9482.0,
+        "min_lots_for_weight_lower": 2,
+        "max_buyable_lots": 52,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "FJ",
+        "max_drawdown": -0.3486,
+        "drawdown_ok": false,
+        "one_lot_cost": 13751.0,
+        "min_lots_for_weight_lower": 2,
+        "max_buyable_lots": 36,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "PAB",
+        "max_drawdown": -0.1924,
+        "drawdown_ok": true,
+        "one_lot_cost": 1125.0,
+        "min_lots_for_weight_lower": 14,
+        "max_buyable_lots": 444,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "CMB",
+        "max_drawdown": -0.1681,
+        "drawdown_ok": true,
+        "one_lot_cost": 3790.0,
+        "min_lots_for_weight_lower": 4,
+        "max_buyable_lots": 131,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "ABC",
+        "max_drawdown": -0.2432,
+        "drawdown_ok": false,
+        "one_lot_cost": 681.0,
+        "min_lots_for_weight_lower": 23,
+        "max_buyable_lots": 734,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "PINGAN",
+        "max_drawdown": -0.2421,
+        "drawdown_ok": false,
+        "one_lot_cost": 5953.0,
+        "min_lots_for_weight_lower": 3,
+        "max_buyable_lots": 83,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "CITICS",
+        "max_drawdown": -0.248,
+        "drawdown_ok": false,
+        "one_lot_cost": 2733.0,
+        "min_lots_for_weight_lower": 6,
+        "max_buyable_lots": 182,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "CIB",
+        "max_drawdown": -0.2738,
+        "drawdown_ok": false,
+        "one_lot_cost": 1773.0,
+        "min_lots_for_weight_lower": 9,
+        "max_buyable_lots": 282,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "HIK",
+        "max_drawdown": -0.1539,
+        "drawdown_ok": true,
+        "one_lot_cost": 3536.0,
+        "min_lots_for_weight_lower": 5,
+        "max_buyable_lots": 141,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "BOE",
+        "max_drawdown": -0.1587,
+        "drawdown_ok": true,
+        "one_lot_cost": 419.0,
+        "min_lots_for_weight_lower": 36,
+        "max_buyable_lots": 1193,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "LUXSHARE",
+        "max_drawdown": -0.3387,
+        "drawdown_ok": false,
+        "one_lot_cost": 7606.0,
+        "min_lots_for_weight_lower": 2,
+        "max_buyable_lots": 65,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "BYD",
+        "max_drawdown": -0.3475,
+        "drawdown_ok": false,
+        "one_lot_cost": 10044.0,
+        "min_lots_for_weight_lower": 2,
+        "max_buyable_lots": 49,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "CATL",
+        "max_drawdown": -0.1877,
+        "drawdown_ok": true,
+        "one_lot_cost": 44611.0,
+        "min_lots_for_weight_lower": 1,
+        "max_buyable_lots": 11,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "MIDEA",
+        "max_drawdown": -0.1232,
+        "drawdown_ok": true,
+        "one_lot_cost": 8067.0,
+        "min_lots_for_weight_lower": 2,
+        "max_buyable_lots": 61,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "GREE",
+        "max_drawdown": -0.1801,
+        "drawdown_ok": true,
+        "one_lot_cost": 4037.0,
+        "min_lots_for_weight_lower": 4,
+        "max_buyable_lots": 123,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "NAURA",
+        "max_drawdown": -0.1905,
+        "drawdown_ok": true,
+        "one_lot_cost": 57026.0,
+        "min_lots_for_weight_lower": 1,
+        "max_buyable_lots": 8,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "IFLYTEK",
+        "max_drawdown": -0.2845,
+        "drawdown_ok": false,
+        "one_lot_cost": 5030.0,
+        "min_lots_for_weight_lower": 3,
+        "max_buyable_lots": 99,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "LONGI",
+        "max_drawdown": -0.2825,
+        "drawdown_ok": false,
+        "one_lot_cost": 1661.0,
+        "min_lots_for_weight_lower": 10,
+        "max_buyable_lots": 301,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "ZIJIN",
+        "max_drawdown": -0.2962,
+        "drawdown_ok": false,
+        "one_lot_cost": 3427.0,
+        "min_lots_for_weight_lower": 5,
+        "max_buyable_lots": 145,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "SINOPEC",
+        "max_drawdown": -0.3338,
+        "drawdown_ok": false,
+        "one_lot_cost": 522.0,
+        "min_lots_for_weight_lower": 29,
+        "max_buyable_lots": 957,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "CSEC",
+        "max_drawdown": -0.0884,
+        "drawdown_ok": true,
+        "one_lot_cost": 4517.0,
+        "min_lots_for_weight_lower": 4,
+        "max_buyable_lots": 110,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "YANGTZE",
+        "max_drawdown": -0.155,
+        "drawdown_ok": true,
+        "one_lot_cost": 2710.0,
+        "min_lots_for_weight_lower": 6,
+        "max_buyable_lots": 184,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "HENGRUI",
+        "max_drawdown": -0.2876,
+        "drawdown_ok": false,
+        "one_lot_cost": 5352.0,
+        "min_lots_for_weight_lower": 3,
+        "max_buyable_lots": 93,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "MINDRAY",
+        "max_drawdown": -0.3663,
+        "drawdown_ok": false,
+        "one_lot_cost": 16921.0,
+        "min_lots_for_weight_lower": 1,
+        "max_buyable_lots": 29,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "MUYUAN",
+        "max_drawdown": -0.2778,
+        "drawdown_ok": false,
+        "one_lot_cost": 4432.0,
+        "min_lots_for_weight_lower": 4,
+        "max_buyable_lots": 112,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "SFEX",
+        "max_drawdown": -0.2897,
+        "drawdown_ok": false,
+        "one_lot_cost": 3742.0,
+        "min_lots_for_weight_lower": 5,
+        "max_buyable_lots": 133,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "VANKE",
+        "max_drawdown": -0.479,
+        "drawdown_ok": false,
+        "one_lot_cost": 409.0,
+        "min_lots_for_weight_lower": 37,
+        "max_buyable_lots": 1222,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      },
+      {
+        "ticker": "COSCO",
+        "max_drawdown": -0.1732,
+        "drawdown_ok": true,
+        "one_lot_cost": 1405.0,
+        "min_lots_for_weight_lower": 11,
+        "max_buyable_lots": 355,
+        "can_afford_one_lot": true,
+        "can_meet_min_weight": true
+      }
+    ],
+    "n_drawdown_ok": 11,
+    "n_drawdown_fail": 18,
+    "all_drawdown_fail": false,
+    "any_stock_affordable": true,
+    "any_stock_meets_min_weight": true,
+    "drawdown_threshold": 0.2,
+    "drawdown_note": "Single-stock drawdown check only. Portfolio diversification may reduce combined drawdown. See optimizer_stats for portfolio-level rejection counts.",
+    "summary": "单票 drawdown ≤20%: 11/29 只通过"
+  },
+  "industry": {
+    "enabled": true,
+    "n_sectors": 17,
+    "stock_count_per_sector": {
+      "食品饮料": 3,
+      "银行": 4,
+      "非银金融": 2,
+      "计算机": 2,
+      "电子": 3,
+      "汽车": 1,
+      "电力设备": 2,
+      "家用电器": 2,
+      "有色金属": 1,
+      "石油石化": 1,
+      "煤炭": 1,
+      "公用事业": 1,
+      "医药生物": 1,
+      "其他": 1,
+      "农林牧渔": 1,
+      "交通运输": 2,
+      "房地产": 1
+    },
+    "max_weight_per_sector": 0.25,
+    "max_stocks_per_sector": 3,
+    "max_possible_stocks": 28,
+    "sectors_vs_kmax_ok": true,
+    "can_fill_kmax": true,
+    "sector_weight_capacity": 4.25,
+    "sector_weight_capacity_lt_1": false,
+    "messages": [],
+    "summary": "行业约束: 17 个行业, 最多 28 只持股, 权重容量 425%"
+  },
+  "integer_lots": {
+    "enabled": true,
+    "total_asset": 500000.0,
+    "n_with_price": 29,
+    "min_one_lot_cost": 409.0,
+    "max_one_lot_cost": 57026.0,
+    "cheapest_ticker": "VANKE",
+    "any_stock_affordable": true,
+    "min_invested_ratio": 0.8,
+    "min_invested_ratio_enabled": true,
+    "min_invested_feasible": true,
+    "required_positions_for_min_invested": 4,
+    "kmax": 4,
+    "per_stock": [
+      {
+        "ticker": "WLY",
+        "price": 90.85,
+        "one_lot_cost": 9085.0
+      },
+      {
+        "ticker": "LZJ",
+        "price": 94.82,
+        "one_lot_cost": 9482.0
+      },
+      {
+        "ticker": "FJ",
+        "price": 137.51,
+        "one_lot_cost": 13751.0
+      },
+      {
+        "ticker": "PAB",
+        "price": 11.25,
+        "one_lot_cost": 1125.0
+      },
+      {
+        "ticker": "CMB",
+        "price": 37.9,
+        "one_lot_cost": 3790.0
+      },
+      {
+        "ticker": "ABC",
+        "price": 6.81,
+        "one_lot_cost": 681.0
+      },
+      {
+        "ticker": "PINGAN",
+        "price": 59.53,
+        "one_lot_cost": 5953.0
+      },
+      {
+        "ticker": "CITICS",
+        "price": 27.33,
+        "one_lot_cost": 2733.0
+      },
+      {
+        "ticker": "CIB",
+        "price": 17.73,
+        "one_lot_cost": 1773.0
+      },
+      {
+        "ticker": "HIK",
+        "price": 35.36,
+        "one_lot_cost": 3536.0
+      },
+      {
+        "ticker": "BOE",
+        "price": 4.19,
+        "one_lot_cost": 419.0
+      },
+      {
+        "ticker": "LUXSHARE",
+        "price": 76.06,
+        "one_lot_cost": 7606.0
+      },
+      {
+        "ticker": "BYD",
+        "price": 100.44,
+        "one_lot_cost": 10044.0
+      },
+      {
+        "ticker": "CATL",
+        "price": 446.11,
+        "one_lot_cost": 44611.0
+      },
+      {
+        "ticker": "MIDEA",
+        "price": 80.67,
+        "one_lot_cost": 8067.0
+      },
+      {
+        "ticker": "GREE",
+        "price": 40.37,
+        "one_lot_cost": 4037.0
+      },
+      {
+        "ticker": "NAURA",
+        "price": 570.26,
+        "one_lot_cost": 57026.0
+      },
+      {
+        "ticker": "IFLYTEK",
+        "price": 50.3,
+        "one_lot_cost": 5030.0
+      },
+      {
+        "ticker": "LONGI",
+        "price": 16.61,
+        "one_lot_cost": 1661.0
+      },
+      {
+        "ticker": "ZIJIN",
+        "price": 34.27,
+        "one_lot_cost": 3427.0
+      },
+      {
+        "ticker": "SINOPEC",
+        "price": 5.22,
+        "one_lot_cost": 522.0
+      },
+      {
+        "ticker": "CSEC",
+        "price": 45.17,
+        "one_lot_cost": 4517.0
+      },
+      {
+        "ticker": "YANGTZE",
+        "price": 27.1,
+        "one_lot_cost": 2710.0
+      },
+      {
+        "ticker": "HENGRUI",
+        "price": 53.52,
+        "one_lot_cost": 5352.0
+      },
+      {
+        "ticker": "MINDRAY",
+        "price": 169.21,
+        "one_lot_cost": 16921.0
+      },
+      {
+        "ticker": "MUYUAN",
+        "price": 44.32,
+        "one_lot_cost": 4432.0
+      },
+      {
+        "ticker": "SFEX",
+        "price": 37.42,
+        "one_lot_cost": 3742.0
+      },
+      {
+        "ticker": "VANKE",
+        "price": 4.09,
+        "one_lot_cost": 409.0
+      },
+      {
+        "ticker": "COSCO",
+        "price": 14.05,
+        "one_lot_cost": 1405.0
+      }
+    ],
+    "summary": "整数手: 29/29 只有价格, 最便宜一手 VANKE 409元"
+  },
+  "optimizer_stats": null,
+  "suggestions": []
+}

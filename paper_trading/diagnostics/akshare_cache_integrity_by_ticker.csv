@@ -1,0 +1,30 @@
+﻿ticker,code,name,status,raw_exists,qfq_exists,raw_date_min,raw_date_max,qfq_date_min,qfq_date_max,raw_days,qfq_days,issues,execution_prices,raw_only_dates,qfq_only_dates
+WLY,000858,wly,WARN,True,True,2021-04-06,2026-05-12,2021-04-06,2026-05-11,1234,1233,raw-only:1,close; next_open; vwap,1,0
+LZJ,000568,lzj,WARN,True,True,2021-04-06,2026-05-12,2021-04-06,2026-05-11,1234,1233,raw-only:1,close; next_open; vwap,1,0
+FJ,600809,fj,PASS,True,True,2021-04-08,2026-05-12,2021-04-08,2026-05-12,1232,1232,,close; next_open; vwap,0,0
+PAB,000001,pab,PASS,True,True,2021-04-06,2026-05-12,2021-04-06,2026-05-12,1234,1234,,close; next_open; vwap,0,0
+CMB,600036,cmb,WARN,True,True,2021-04-06,2026-05-12,2021-04-06,2026-05-11,1234,1233,raw-only:1,close; next_open; vwap,1,0
+ABC,601288,abc,PASS,True,True,2021-04-06,2026-05-11,2021-04-06,2026-05-11,1233,1233,,close; next_open; vwap,0,0
+PINGAN,601318,pingan,WARN,True,True,2021-04-08,2026-05-12,2021-04-08,2026-05-11,1232,1231,raw-only:1,close; next_open; vwap,1,0
+CITICS,600030,citics,PASS,True,True,2021-04-08,2026-05-11,2021-04-08,2026-05-11,1231,1231,,close; next_open; vwap,0,0
+CIB,601166,cib,PASS,True,True,2021-04-08,2026-05-11,2021-04-08,2026-05-11,1231,1231,,close; next_open; vwap,0,0
+HIK,002415,hik,PASS,True,True,2021-04-06,2026-05-11,2021-04-06,2026-05-11,1233,1233,,close; next_open; vwap,0,0
+BOE,000725,boe,PASS,True,True,2021-04-06,2026-05-11,2021-04-06,2026-05-11,1233,1233,,close; next_open; vwap,0,0
+LUXSHARE,002475,luxshare,PASS,True,True,2021-04-06,2026-05-11,2021-04-06,2026-05-11,1233,1233,,close; next_open; vwap,0,0
+BYD,002594,byd,PASS,True,True,2021-04-06,2026-05-11,2021-04-06,2026-05-11,1233,1233,,close; next_open; vwap,0,0
+CATL,300750,catl,WARN,True,True,2021-04-06,2026-05-11,2021-04-06,2026-05-12,1233,1234,qfq-only:1,close; next_open; vwap,0,1
+MIDEA,000333,midea,PASS,True,True,2021-04-08,2026-05-11,2021-04-08,2026-05-11,1231,1231,,close; next_open; vwap,0,0
+GREE,000651,gree,WARN,True,True,2021-04-08,2026-05-12,2021-04-08,2026-05-11,1232,1231,raw-only:1,close; next_open; vwap,1,0
+NAURA,002371,naura,WARN,True,True,2021-04-08,2026-05-12,2021-04-08,2026-05-11,1232,1231,raw-only:1,close; next_open; vwap,1,0
+IFLYTEK,002230,iflytek,PASS,True,True,2021-04-08,2026-05-11,2021-04-08,2026-05-11,1231,1231,,close; next_open; vwap,0,0
+LONGI,601012,longi,WARN,True,True,2021-04-06,2026-05-11,2021-04-06,2026-05-12,1233,1234,qfq-only:1,close; next_open; vwap,0,1
+ZIJIN,601899,zijin,PASS,True,True,2021-04-06,2026-05-11,2021-04-06,2026-05-11,1233,1233,,close; next_open; vwap,0,0
+SINOPEC,600028,sinopec,PASS,True,True,2021-04-08,2026-05-12,2021-04-08,2026-05-12,1232,1232,,close; next_open; vwap,0,0
+CSEC,601088,csec,PASS,True,True,2021-04-08,2026-05-12,2021-04-08,2026-05-12,1222,1222,,close; next_open; vwap,0,0
+YANGTZE,600900,yangtze,WARN,True,True,2021-04-08,2026-05-12,2021-04-08,2026-05-11,1221,1231,raw-only:1; qfq-only:11,close; next_open; vwap,1,11
+HENGRUI,600276,hengrui,WARN,True,True,2021-04-06,2026-05-11,2021-04-06,2026-05-12,1233,1234,qfq-only:1,close; next_open; vwap,0,1
+MINDRAY,300760,mindray,PASS,True,True,2021-04-06,2026-05-11,2021-04-06,2026-05-11,1233,1233,,close; next_open; vwap,0,0
+MUYUAN,002714,muyuan,PASS,True,True,2021-04-08,2026-05-11,2021-04-08,2026-05-11,1231,1231,,close; next_open; vwap,0,0
+SFEX,002352,sfex,PASS,True,True,2021-04-08,2026-05-11,2021-04-08,2026-05-11,1231,1231,,close; next_open; vwap,0,0
+VANKE,000002,vanke,PASS,True,True,2021-04-08,2026-05-11,2021-04-08,2026-05-11,1231,1231,,close; next_open; vwap,0,0
+COSCO,601919,cosco,PASS,True,True,2021-04-08,2026-05-11,2021-04-08,2026-05-11,1231,1231,,close; next_open; vwap,0,0

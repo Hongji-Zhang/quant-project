@@ -1,0 +1,64 @@
+{
+  "timestamp": "2026-05-14T21:44:04.279938",
+  "total_checks": 11,
+  "passed": 11,
+  "failed": 0,
+  "overall": "PASS",
+  "checks": [
+    {
+      "name": "git_status_clean",
+      "passed": true,
+      "detail": "clean"
+    },
+    {
+      "name": "holdings_yaml",
+      "passed": true,
+      "detail": "kmax=10, candidates=29"
+    },
+    {
+      "name": "corporate_actions_yaml",
+      "passed": true,
+      "detail": "70 events (9 share-change, 61 cash)"
+    },
+    {
+      "name": "output_results_exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_attribution_kmax4",
+      "passed": true,
+      "detail": "kmax=4, stocks=4, invested=80.6%"
+    },
+    {
+      "name": "pipeline_k4_feasible",
+      "passed": true,
+      "detail": "skipped (--quick)"
+    },
+    {
+      "name": "dry_run",
+      "passed": true,
+      "detail": "pass"
+    },
+    {
+      "name": "paper_ledger_summary",
+      "passed": true,
+      "detail": "pass"
+    },
+    {
+      "name": "paper_compare_skip_run",
+      "passed": true,
+      "detail": "pass"
+    },
+    {
+      "name": "paper_compare_history_summary",
+      "passed": true,
+      "detail": "pass"
+    },
+    {
+      "name": "FINAL_attribution_kmax4",
+      "passed": true,
+      "detail": "kmax=4"
+    }
+  ]
+}

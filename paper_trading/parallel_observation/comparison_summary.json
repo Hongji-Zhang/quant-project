@@ -1,0 +1,78 @@
+{
+  "timestamp": "2026-05-14T21:44:02.920618",
+  "k5_official": {
+    "kmax": 5,
+    "n_stocks": 5,
+    "tickers": [
+      "LUXSHARE",
+      "GREE",
+      "IFLYTEK",
+      "MUYUAN",
+      "VANKE"
+    ],
+    "weights": {
+      "LUXSHARE": 0.197756,
+      "GREE": 0.032296,
+      "IFLYTEK": 0.19114,
+      "MUYUAN": 0.186144,
+      "VANKE": 0.199592
+    },
+    "sharpe_objective": -0.010707,
+    "expected_return": 0.000316,
+    "monthly_std_dev": 0.012625,
+    "invested_ratio": 0.8069,
+    "total_trade_cost": 912.79,
+    "feasible": true,
+    "dry_run_pass": true
+  },
+  "k4_candidate": {
+    "kmax": 4,
+    "n_stocks": 4,
+    "tickers": [
+      "CMB",
+      "HIK",
+      "GREE",
+      "MUYUAN"
+    ],
+    "weights": {
+      "CMB": 0.06822,
+      "HIK": 0.24752,
+      "GREE": 0.24222,
+      "MUYUAN": 0.248192
+    },
+    "sharpe_objective": -0.025987,
+    "expected_return": 0.000184,
+    "monthly_std_dev": 0.010267,
+    "invested_ratio": 0.8062,
+    "total_trade_cost": 910.96,
+    "feasible": true,
+    "dry_run_pass": true
+  },
+  "diff": {
+    "common_tickers": [
+      "GREE",
+      "MUYUAN"
+    ],
+    "k5_only_tickers": [
+      "IFLYTEK",
+      "LUXSHARE",
+      "VANKE"
+    ],
+    "k4_only_tickers": [
+      "CMB",
+      "HIK"
+    ],
+    "sharpe_delta": -0.01528,
+    "cost_delta": -1.83,
+    "invested_delta": -0.0007
+  },
+  "output_attribution": {
+    "official_output": "output/results.json → KMAX=4",
+    "verified": true,
+    "verified_kmax": 4,
+    "k4_results_dir": "paper_trading/parallel_observation/latest_k4_candidate/",
+    "k5_results_dir": "paper_trading/parallel_observation/latest_k5_official/"
+  },
+  "recommendation": "continue_parallel_observation",
+  "official_baseline_switched_to_k4": true
+}

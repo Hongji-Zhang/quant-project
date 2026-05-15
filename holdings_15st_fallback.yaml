@@ -1,0 +1,110 @@
+portfolio:
+  total_asset_value: 500000.0
+  positions: []
+costs:
+  commission_rate: 0.00025
+  min_commission: 5.0
+  stamp_tax_rate: 0.0005
+  transfer_fee_rate: 1.0e-05
+  slippage_rate: 0.002
+parameters:
+  risk_free_rate: 4.0e-05
+  transaction_cost: 0.00051
+  kmax: 10
+  weight_lower: 0.03
+  weight_upper: 0.25
+  turnover_max: 1.0
+  target_return: 0.0
+  target_return_quantile: 0.35
+  target_return_floor: 0.0001
+  target_return_cap: null
+  min_invested_ratio: 0.8
+mapping: {}
+dynamic_pool:
+  enabled: false
+  pool_size: 100
+  base_index: 000906
+manual_include: []
+manual_exclude: []
+candidates:
+- WLY
+- LZJ
+- FJ
+- PAB
+- CMB
+- ABC
+- HIK
+- BOE
+- LUXSHARE
+- BYD
+- CATL
+- LONGI
+- HENGRUI
+- MINDRAY
+- ZIJIN
+expected_return:
+  method: shrinkage
+  shrink_strength: 0.5
+  base_return: risk_free
+  cap: null
+  floor: 0.0
+  auto_clip: false
+  report: true
+  frequency_alignment:
+    enabled: true
+    factor_model_frequency: monthly
+    trading_days_per_month: 21
+factor_weighting:
+  method: equal
+  ic_lookback_periods: 12
+  forward_return_days: 20
+  lookback_days: 252
+  min_ic_periods: 6
+  min_assets_for_ic: 20
+  allow_negative_ic: false
+  fallback: equal
+  report: true
+simulation:
+  execution_price: next_close
+  fallback_price: prev_close
+  allow_partial_fill: true
+  max_participation_rate: 0.005
+  t_plus_one: true
+  rebalance_freq: 20
+  drift_threshold: 0.03
+  train_window: 252
+  min_train_days: 250
+  limit_thresholds:
+    main_board: 0.1
+    chinext: 0.2
+    st: 0.05
+data_fetch:
+  primary_source: akshare
+  fallback_sources:
+  - baostock
+  use_cache_first: true
+  use_cache_on_failure: true
+  incremental_update: true
+  refresh_qfq_days: 120
+  monthly_full_refresh_qfq: true
+  max_retries: 3
+  retry_delay_seconds: 2
+  request_sleep_seconds: 1
+  batch_size: 20
+  batch_sleep_seconds: 10
+  min_valid_days: 250
+  paths:
+    raw_cache: data/normalized/daily_ohlcv_raw.csv
+    qfq_cache: data/normalized/daily_ohlcv_qfq.csv
+    latest_prices: data/normalized/latest_prices.json
+  baostock:
+    enabled: true
+    raw_adjustflag: '3'
+    qfq_adjustflag: '2'
+optimizer:
+  time_budget_seconds: 120
+  max_subsets: null
+  integer_search_method: continuous_repair
+  beam_width: 20
+  greedy_seed_count: 10
+  repair_top_multiplier: 2

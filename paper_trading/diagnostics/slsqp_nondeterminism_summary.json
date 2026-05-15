@@ -1,0 +1,196 @@
+{
+  "n_feasible": 10,
+  "n_total": 10,
+  "n_failed": 0,
+  "field_stats": {
+    "sharpe_objective": {
+      "n": 10,
+      "mean": -0.025987,
+      "std": 0.0,
+      "min": -0.025987,
+      "max": -0.025987,
+      "cv": 0.0
+    },
+    "expected_return": {
+      "n": 10,
+      "mean": 0.00018399999999999997,
+      "std": 2.8571235909641123e-20,
+      "min": 0.000184,
+      "max": 0.000184,
+      "cv": 1.552784560306583e-16
+    },
+    "monthly_std_dev": {
+      "n": 10,
+      "mean": 0.010267,
+      "std": 0.0,
+      "min": 0.010267,
+      "max": 0.010267,
+      "cv": 0.0
+    },
+    "invested_ratio": {
+      "n": 10,
+      "mean": 0.8062000000000001,
+      "std": 1.1702778228589004e-16,
+      "min": 0.8062,
+      "max": 0.8062,
+      "cv": 1.4515973987334412e-16
+    },
+    "invested_amount": {
+      "n": 10,
+      "mean": 403076.0,
+      "std": 0.0,
+      "min": 403076.0,
+      "max": 403076.0,
+      "cv": 0.0
+    },
+    "post_cash": {
+      "n": 10,
+      "mean": 96013.04000000001,
+      "std": 1.533906547977618e-11,
+      "min": 96013.04,
+      "max": 96013.04,
+      "cv": 1.5976023131624806e-16
+    },
+    "total_trade_cost": {
+      "n": 10,
+      "mean": 910.9599999999998,
+      "std": 2.396728981215028e-13,
+      "min": 910.96,
+      "max": 910.96,
+      "cv": 2.630992558635976e-16
+    },
+    "total_turnover": {
+      "n": 10,
+      "mean": 0.806152,
+      "std": 0.0,
+      "min": 0.806152,
+      "max": 0.806152,
+      "cv": 0.0
+    },
+    "n_stocks": {
+      "n": 10,
+      "mean": 4.0,
+      "std": 0.0,
+      "min": 4.0,
+      "max": 4.0,
+      "cv": 0.0
+    }
+  },
+  "ticker_stability": {
+    "CMB": {
+      "selection_rate": 100.0,
+      "appeared_in": "10/10",
+      "mean_weight": 0.06822,
+      "std_weight": 0.0,
+      "min_weight": 0.06822,
+      "max_weight": 0.06822,
+      "mean_lots": 9.0,
+      "lots_values": [
+        9
+      ]
+    },
+    "GREE": {
+      "selection_rate": 100.0,
+      "appeared_in": "10/10",
+      "mean_weight": 0.24222,
+      "std_weight": 0.0,
+      "min_weight": 0.24222,
+      "max_weight": 0.24222,
+      "mean_lots": 30.0,
+      "lots_values": [
+        30
+      ]
+    },
+    "HIK": {
+      "selection_rate": 100.0,
+      "appeared_in": "10/10",
+      "mean_weight": 0.24752,
+      "std_weight": 0.0,
+      "min_weight": 0.24752,
+      "max_weight": 0.24752,
+      "mean_lots": 35.0,
+      "lots_values": [
+        35
+      ]
+    },
+    "MUYUAN": {
+      "selection_rate": 100.0,
+      "appeared_in": "10/10",
+      "mean_weight": 0.248192,
+      "std_weight": 0.0,
+      "min_weight": 0.248192,
+      "max_weight": 0.248192,
+      "mean_lots": 28.0,
+      "lots_values": [
+        28
+      ]
+    }
+  },
+  "best_run": {
+    "run": 10,
+    "sharpe_objective": -0.025987,
+    "selected_tickers": "CMB,GREE,HIK,MUYUAN",
+    "expected_return": 0.000184,
+    "monthly_std_dev": 0.010267
+  },
+  "worst_run": {
+    "run": 1,
+    "sharpe_objective": -0.025987,
+    "selected_tickers": "CMB,GREE,HIK,MUYUAN",
+    "expected_return": 0.000184,
+    "monthly_std_dev": 0.010267
+  },
+  "sharpe_spread": 0.0,
+  "all_feasible_runs": [
+    {
+      "run": 1,
+      "sharpe_objective": -0.025987,
+      "selected_tickers": "CMB,GREE,HIK,MUYUAN"
+    },
+    {
+      "run": 2,
+      "sharpe_objective": -0.025987,
+      "selected_tickers": "CMB,GREE,HIK,MUYUAN"
+    },
+    {
+      "run": 3,
+      "sharpe_objective": -0.025987,
+      "selected_tickers": "CMB,GREE,HIK,MUYUAN"
+    },
+    {
+      "run": 4,
+      "sharpe_objective": -0.025987,
+      "selected_tickers": "CMB,GREE,HIK,MUYUAN"
+    },
+    {
+      "run": 5,
+      "sharpe_objective": -0.025987,
+      "selected_tickers": "CMB,GREE,HIK,MUYUAN"
+    },
+    {
+      "run": 6,
+      "sharpe_objective": -0.025987,
+      "selected_tickers": "CMB,GREE,HIK,MUYUAN"
+    },
+    {
+      "run": 7,
+      "sharpe_objective": -0.025987,
+      "selected_tickers": "CMB,GREE,HIK,MUYUAN"
+    },
+    {
+      "run": 8,
+      "sharpe_objective": -0.025987,
+      "selected_tickers": "CMB,GREE,HIK,MUYUAN"
+    },
+    {
+      "run": 9,
+      "sharpe_objective": -0.025987,
+      "selected_tickers": "CMB,GREE,HIK,MUYUAN"
+    },
+    {
+      "run": 10,
+      "sharpe_objective": -0.025987,
+      "selected_tickers": "CMB,GREE,HIK,MUYUAN"
+    }
+  ]
+}

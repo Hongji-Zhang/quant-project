@@ -1,0 +1,37 @@
+{
+  "generated": "2026-05-14T21:44:04.271519",
+  "total_observations": 18,
+  "last_observation": "2026-05-14T21:44:02",
+  "sample_size_warning": false,
+  "k4_sharpe": {
+    "mean": -0.025987,
+    "median": -0.025987,
+    "stdev": 0.0
+  },
+  "k5_sharpe": {
+    "mean": -0.010707,
+    "median": -0.010707,
+    "stdev": 0.0
+  },
+  "sharpe_diff_mean": -0.01528,
+  "k4_invested_ratio_mean": 0.8062,
+  "k5_invested_ratio_mean": 0.8069,
+  "k4_ticker_frequency": {
+    "CMB": 18,
+    "HIK": 18,
+    "GREE": 18,
+    "MUYUAN": 18
+  },
+  "k5_ticker_frequency": {
+    "LUXSHARE": 18,
+    "GREE": 18,
+    "IFLYTEK": 18,
+    "MUYUAN": 18,
+    "VANKE": 18
+  },
+  "k4_sharpe_wins": 0,
+  "k5_sharpe_wins": 18,
+  "ties": 0,
+  "recommendation": "continue_parallel_observation",
+  "do_not_switch_default": true
+}

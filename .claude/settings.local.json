@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(python pipeline.py --fetch --kmax 3)",
+      "Bash(pip install *)",
+      "Bash(pip list *)",
+      "Bash(python3 -c \"import akshare; print\\('akshare available'\\)\")",
+      "Bash(python -c \"import akshare; print\\('akshare available'\\)\")"
+    ]
+  }
+}

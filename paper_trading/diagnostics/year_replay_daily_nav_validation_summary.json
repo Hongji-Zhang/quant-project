@@ -1,0 +1,106 @@
+{
+  "validation_date": "2026-05-14",
+  "validator": "Agent C - Daily Equity Tracking Validation",
+  "status": "ALL_PASS",
+  "windows": {
+    "2024H1": {
+      "period": "2024-01-02 ~ 2024-06-28",
+      "trading_days": 117,
+      "initial_capital": 500000.0,
+      "final_equity": 549375.06,
+      "total_return": 0.0988,
+      "cagr": 0.2073,
+      "max_drawdown_monthly": 0.0175,
+      "max_drawdown_daily": 0.0495,
+      "daily_monthly_drawdown_ratio": 2.8286,
+      "daily_nav_points": 117,
+      "monthly_volatility": 0.025497,
+      "annualized_volatility": 0.0883,
+      "sharpe_ratio": 2.2159,
+      "total_trades": 21,
+      "total_cost": 2837.94,
+      "avg_invested_ratio": 0.8086,
+      "max_single_weight": 0.2423,
+      "n_rebalances": 6,
+      "n_feasible": 6,
+      "n_infeasible": 0,
+      "feasible_rate": 1.0,
+      "negative_cash_events": 0,
+      "negative_holdings_events": 0,
+      "non_integer_lot_events": 0,
+      "constraint_violations": 0,
+      "typical_tickers": ["ABC", "CSEC", "ZIJIN", "COSCO"],
+      "snapshot_path": "paper_trading/year_replay_2024-01-01_2024-06-30_adjusted_none_close_ns_k4_snapshot.json",
+      "daily_nav_path": "paper_trading/year_replay_2024-01-01_2024-06-30_adjusted_none_close_ns_k4_daily_nav.csv"
+    },
+    "2023_2025": {
+      "period": "2023-01-03 ~ 2025-12-31",
+      "trading_days": 727,
+      "initial_capital": 500000.0,
+      "final_equity": 670420.93,
+      "total_return": 0.3408,
+      "cagr": 0.1027,
+      "max_drawdown_monthly": 0.0984,
+      "max_drawdown_daily": 0.1513,
+      "daily_monthly_drawdown_ratio": 1.5376,
+      "daily_nav_points": 727,
+      "monthly_volatility": 0.027451,
+      "annualized_volatility": 0.0951,
+      "sharpe_ratio": 0.9911,
+      "total_trades": 109,
+      "total_cost": 13431.07,
+      "avg_invested_ratio": 0.8225,
+      "max_single_weight": 0.2571,
+      "n_rebalances": 36,
+      "n_feasible": 36,
+      "n_infeasible": 0,
+      "feasible_rate": 1.0,
+      "negative_cash_events": 0,
+      "negative_holdings_events": 0,
+      "non_integer_lot_events": 0,
+      "constraint_violations": 0,
+      "typical_tickers": ["ABC", "CATL", "NAURA", "ZIJIN"],
+      "snapshot_path": "paper_trading/year_replay_2023-01-01_2026-01-01_adjusted_none_close_ns_k4_snapshot.json",
+      "daily_nav_path": "paper_trading/year_replay_2023-01-01_2026-01-01_adjusted_none_close_ns_k4_daily_nav.csv"
+    }
+  },
+  "invariants": {
+    "monthly_drawdown_field_present": {
+      "status": "PASS",
+      "detail": "Both snapshots contain max_drawdown field"
+    },
+    "daily_drawdown_gte_monthly": {
+      "status": "PASS",
+      "detail": "2024H1: 4.95% >= 1.75%; 2023-2025: 15.13% >= 9.84%"
+    },
+    "daily_nav_csv_exists_and_readable": {
+      "status": "PASS",
+      "detail": "Both files exist with correct format (date,equity,cash,market_value,drawdown)"
+    },
+    "snapshot_has_both_drawdown_fields": {
+      "status": "PASS",
+      "detail": "Both snapshots contain max_drawdown and daily_max_drawdown"
+    },
+    "final_equity_not_corrupted": {
+      "status": "PASS",
+      "detail": "Both windows match expected values from prior K4 runs"
+    },
+    "trade_count_and_feasible_months_correct": {
+      "status": "PASS",
+      "detail": "100% feasible rate both windows; trade counts consistent with rebalance frequency"
+    },
+    "no_negative_events": {
+      "status": "PASS",
+      "detail": "Zero negative cash, holdings, integer-lot, and constraint events in both windows"
+    },
+    "audit_pass": {
+      "status": "PASS",
+      "detail": "0 total issues in both audit reports"
+    }
+  },
+  "key_finding": {
+    "summary": "Monthly sampling underestimates true peak-to-trough risk by 1.5x to 2.8x",
+    "explanation": "Intra-month drawdowns are invisible to month-end snapshots. The amplification is larger in shorter windows where a single bad week dominates. In the full 3-year window, the worst month-end drawdown is more likely to coincide with the true trough, narrowing the ratio.",
+    "recommendation": "Daily NAV tracking should be the standard for drawdown reporting. Monthly-only reporting is misleading for risk assessment."
+  }
+}

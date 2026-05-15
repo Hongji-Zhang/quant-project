@@ -1,0 +1,17 @@
+[
+  {
+    "basename": "year_replay_2023-01-01_2026-01-01_adjusted_none_next_open_k5",
+    "start": "2023-01-01",
+    "end": "2026-01-01",
+    "valuation_mode": "adjusted",
+    "execution_price": "next_open",
+    "winsorize_returns": null,
+    "kmax": 5,
+    "capital": 500000.0,
+    "final_equity": 685842.53,
+    "total_return": 0.3717,
+    "sharpe_ratio": 0.9455,
+    "max_drawdown": 0.0928,
+    "timestamp": "2026-05-13T23:24:58.780885"
+  }
+]

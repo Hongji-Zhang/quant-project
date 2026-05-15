@@ -1,0 +1,261 @@
+{
+  "valuation_mode": "adjusted",
+  "execution_price": "close",
+  "single_stop_loss": 0.08,
+  "portfolio_stop_loss": null,
+  "winsorize_returns": null,
+  "corporate_actions_applied": 15,
+  "simulation_period": {
+    "start": "2023-01-03",
+    "end": "2025-12-31"
+  },
+  "initial_capital": 500000.0,
+  "final_equity": 634291.31,
+  "total_return": 0.2686,
+  "cagr": 0.0825,
+  "max_drawdown": 0.1248,
+  "monthly_volatility": 0.029557,
+  "annualized_volatility": 0.1024,
+  "annualized_return": 0.0766,
+  "sharpe_ratio": 0.7481,
+  "total_trades": 100,
+  "total_cost": 12363.88,
+  "avg_invested_ratio": 0.6159,
+  "max_single_weight": 0.25,
+  "n_rebalances": 36,
+  "n_feasible": 36,
+  "n_infeasible": 0,
+  "negative_cash_events": 0,
+  "negative_holdings_events": 0,
+  "non_integer_lot_events": 0,
+  "constraint_violations": 0,
+  "stop_loss_events": [
+    {
+      "rebalance_idx": 3,
+      "date": "2023-03-01",
+      "type": "single_8%",
+      "tickers": [
+        "BYD"
+      ],
+      "peak_equity": 508976.96,
+      "equity_before": 508976.96,
+      "equity_after": 508903.68
+    },
+    {
+      "rebalance_idx": 5,
+      "date": "2023-05-04",
+      "type": "single_8%",
+      "tickers": [
+        "IFLYTEK"
+      ],
+      "peak_equity": 571372.57,
+      "equity_before": 571372.57,
+      "equity_after": 571207.0
+    },
+    {
+      "rebalance_idx": 9,
+      "date": "2023-09-01",
+      "type": "single_8%",
+      "tickers": [
+        "IFLYTEK",
+        "HENGRUI"
+      ],
+      "peak_equity": 571372.57,
+      "equity_before": 521845.65,
+      "equity_after": 521424.87
+    },
+    {
+      "rebalance_idx": 11,
+      "date": "2023-11-01",
+      "type": "single_8%",
+      "tickers": [
+        "SINOPEC",
+        "IFLYTEK"
+      ],
+      "peak_equity": 571372.57,
+      "equity_before": 515311.96,
+      "equity_after": 514860.26
+    },
+    {
+      "rebalance_idx": 14,
+      "date": "2024-02-01",
+      "type": "single_8%",
+      "tickers": [
+        "IFLYTEK",
+        "HENGRUI"
+      ],
+      "peak_equity": 571372.57,
+      "equity_before": 500290.79,
+      "equity_after": 499921.26
+    },
+    {
+      "rebalance_idx": 20,
+      "date": "2024-08-01",
+      "type": "single_8%",
+      "tickers": [
+        "COSCO"
+      ],
+      "peak_equity": 571372.57,
+      "equity_before": 522000.21,
+      "equity_after": 521744.03
+    },
+    {
+      "rebalance_idx": 24,
+      "date": "2024-12-02",
+      "type": "single_8%",
+      "tickers": [
+        "COSCO"
+      ],
+      "peak_equity": 571372.57,
+      "equity_before": 525247.76,
+      "equity_after": 524956.19
+    },
+    {
+      "rebalance_idx": 27,
+      "date": "2025-03-03",
+      "type": "single_8%",
+      "tickers": [
+        "COSCO"
+      ],
+      "peak_equity": 571372.57,
+      "equity_before": 527265.23,
+      "equity_after": 526977.9
+    },
+    {
+      "rebalance_idx": 31,
+      "date": "2025-07-01",
+      "type": "single_8%",
+      "tickers": [
+        "BYD"
+      ],
+      "peak_equity": 571372.57,
+      "equity_before": 554370.68,
+      "equity_after": 554096.33
+    }
+  ],
+  "stop_loss_trigger_count": 9,
+  "final_holdings": [
+    {
+      "ticker": "ABC",
+      "shares": 19300,
+      "lots": 193,
+      "price": 7.68,
+      "value": 148224.0,
+      "weight": 0.2337
+    },
+    {
+      "ticker": "ZIJIN",
+      "shares": 4600,
+      "lots": 46,
+      "price": 34.47,
+      "value": 158562.0,
+      "weight": 0.25
+    },
+    {
+      "ticker": "NAURA",
+      "shares": 300,
+      "lots": 3,
+      "price": 459.08,
+      "value": 137724.0,
+      "weight": 0.2171
+    },
+    {
+      "ticker": "CATL",
+      "shares": 200,
+      "lots": 2,
+      "price": 367.26,
+      "value": 73452.0,
+      "weight": 0.1158
+    }
+  ],
+  "final_cash": 116329.31,
+  "monthly_returns": [
+    -0.001809,
+    0.015761,
+    0.00383,
+    0.055806,
+    0.063099,
+    -0.032593,
+    0.019384,
+    -0.034143,
+    -0.041619,
+    0.00868,
+    -0.021087,
+    -0.005144,
+    -0.005346,
+    -0.01875,
+    0.039311,
+    0.007595,
+    0.03138,
+    0.007845,
+    0.016172,
+    -0.056494,
+    0.014605,
+    0.033885,
+    -0.031173,
+    -0.009966,
+    0.012515,
+    -0.025982,
+    0.017889,
+    0.002841,
+    0.034011,
+    0.002076,
+    0.011893,
+    -0.00275,
+    0.088668,
+    0.010299,
+    -0.001919,
+    0.021013
+  ],
+  "equity_series": [
+    500000.0,
+    499095.48,
+    506961.96,
+    508903.68,
+    537303.57,
+    571207.0,
+    552589.59,
+    563301.19,
+    544068.65,
+    521424.87,
+    525950.96,
+    514860.26,
+    512212.03,
+    509473.79,
+    499921.26,
+    519573.45,
+    523519.71,
+    539947.91,
+    544183.85,
+    552984.21,
+    521744.03,
+    529364.32,
+    547302.08,
+    530240.76,
+    524956.19,
+    531526.25,
+    517716.23,
+    526977.9,
+    528475.06,
+    546449.26,
+    547583.68,
+    554096.33,
+    552572.59,
+    601568.34,
+    607763.98,
+    606597.73,
+    619344.31
+  ],
+  "bugs_found": [],
+  "lookahead_risks": [
+    "未来函数风险: MUYUAN 除权日 2021-06-03 早于首个交易日 2023-01-03",
+    "未来函数风险: HENGRUI 除权日 2021-06-10 早于首个交易日 2023-01-03",
+    "未来函数风险: LONGI 除权日 2021-06-23 早于首个交易日 2023-01-03",
+    "未来函数风险: FJ 除权日 2021-07-05 早于首个交易日 2023-01-03",
+    "未来函数风险: CSEC 除权日 2021-07-12 早于首个交易日 2023-01-03",
+    "未来函数风险: COSCO 除权日 2021-07-14 早于首个交易日 2023-01-03",
+    "未来函数风险: LZJ 除权日 2021-08-20 早于首个交易日 2023-01-03",
+    "未来函数风险: LONGI 除权日 2022-06-06 早于首个交易日 2023-01-03",
+    "未来函数风险: COSCO 除权日 2022-12-14 早于首个交易日 2023-01-03"
+  ]
+}

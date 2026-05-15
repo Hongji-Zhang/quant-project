@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-05-13T18:10:10.376903",
+  "start_date": "2021-01-01",
+  "end_date": "2026-05-13",
+  "universe_size": 44,
+  "total_records": 924,
+  "primary_source": "akshare",
+  "sources_attempted": [
+    "akshare",
+    "baostock"
+  ],
+  "errors": [
+    "no data from akshare or baostock for 688981 SMIC"
+  ],
+  "normalized_schema": {
+    "ticker": "see docs/reference_data_schema.md",
+    "code": "see docs/reference_data_schema.md",
+    "name": "see docs/reference_data_schema.md",
+    "ex_date": "see docs/reference_data_schema.md",
+    "record_date": "see docs/reference_data_schema.md",
+    "payment_date": "see docs/reference_data_schema.md",
+    "event_type": "see docs/reference_data_schema.md",
+    "cash_dividend_per_share": "see docs/reference_data_schema.md",
+    "bonus_share_ratio": "see docs/reference_data_schema.md",
+    "transfer_share_ratio": "see docs/reference_data_schema.md",
+    "share_multiplier": "see docs/reference_data_schema.md",
+    "raw_description": "see docs/reference_data_schema.md",
+    "source": "see docs/reference_data_schema.md",
+    "source_updated_at": "see docs/reference_data_schema.md",
+    "confidence": "see docs/reference_data_schema.md",
+    "notes": "see docs/reference_data_schema.md"
+  },
+  "byd_naura_verification": {
+    "byd_detected": "yes",
+    "byd_record_count": 11,
+    "byd_yaml_multiplier": 3.035762,
+    "byd_direct_multiplier": 3.0,
+    "byd_direct_cash": 3.974,
+    "byd_direct_bonus": 0.8,
+    "byd_direct_transfer": 1.2,
+    "byd_ex_date": "2025-07-29",
+    "byd_yaml_ex_date": "2025-07-29",
+    "byd_source": "direct",
+    "naura_detected": "yes",
+    "naura_record_count": 14,
+    "naura_yaml_multiplier": 1.353239,
+    "naura_direct_multiplier": 1.35,
+    "naura_direct_cash": 1.06,
+    "naura_direct_bonus": 0.0,
+    "naura_direct_transfer": 0.35,
+    "naura_ex_date": "2025-07-03",
+    "naura_yaml_ex_date": "2025-07-03",
+    "naura_source": "direct"
+  }
+}

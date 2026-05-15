@@ -1,0 +1,17 @@
+[
+  {
+    "basename": "year_replay_2023-01-01_2026-01-01_adjusted_none_vwap_k4",
+    "start": "2023-01-01",
+    "end": "2026-01-01",
+    "valuation_mode": "adjusted",
+    "execution_price": "vwap",
+    "winsorize_returns": null,
+    "kmax": 4,
+    "capital": 500000.0,
+    "final_equity": 691543.15,
+    "total_return": 0.3831,
+    "sharpe_ratio": 1.0476,
+    "max_drawdown": 0.0885,
+    "timestamp": "2026-05-13T23:22:00.984315"
+  }
+]

@@ -1,0 +1,794 @@
+# Corporate action events for paper_year_replay.py share/cash adjustment.
+# Applies to holdings that cross ex-dates between rebalance periods.
+#
+# share_multiplier: new_shares = old_shares * share_multiplier
+# cash_dividend_per_share: cash += old_shares * cash_dividend_per_share
+#   (applied before share adjustment)
+#
+# Fields:
+#   ticker, code, ex_date, share_multiplier, cash_dividend_per_share — required
+#   event_type — cash_div / bonus_share / transfer / split / rights / combo
+#   bonus_share_ratio, transfer_share_ratio — per-share, informational
+#   source — akshare_eastmoney / qfq_inferred
+#   confidence — high / medium / low
+#   description, notes — human-readable
+#
+# All values are per 1 share (akshare returns per 10 shares, converted).
+#   share_multiplier = 1 + bonus_share_ratio + transfer_share_ratio
+#
+# Total events: 70 (15 original + 55 cash-only)
+# Cash-only events (2021-2022): 55 added 2026-05-14 from akshare reference data
+
+events:
+  - ticker: SFEX
+    code: "2352"
+    ex_date: "2021-04-20"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.33
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "顺丰控股 cash dividend"
+  - ticker: PINGAN
+    code: "601318"
+    ex_date: "2021-04-22"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 1.4
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "中国平安 cash dividend"
+  - ticker: PAB
+    code: "1"
+    ex_date: "2021-05-14"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.18
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "平安银行 cash dividend"
+  - ticker: HIK
+    code: "2415"
+    ex_date: "2021-05-28"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.8
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "海康威视 cash dividend"
+  - ticker: MINDRAY
+    code: "300760"
+    ex_date: "2021-05-28"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 2.5
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "迈瑞医疗 cash dividend"
+  - ticker: MIDEA
+    code: "333"
+    ex_date: "2021-06-02"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 1.6006
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "美的集团 cash dividend"
+  - ticker: MUYUAN
+    code: "002714"
+    ex_date: "2021-06-03"
+    share_multiplier: 1.4
+    cash_dividend_per_share: 1.461
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.4
+    event_type: transfer,cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "10转4派14.61元"
+  - ticker: BOE
+    code: "725"
+    ex_date: "2021-06-04"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.1
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "京东方A cash dividend"
+  - ticker: IFLYTEK
+    code: "2230"
+    ex_date: "2021-06-08"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.2
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "科大讯飞 cash dividend"
+  - ticker: HENGRUI
+    code: "600276"
+    ex_date: "2021-06-10"
+    share_multiplier: 1.2
+    cash_dividend_per_share: 0.2
+    bonus_share_ratio: 0.2
+    transfer_share_ratio: 0.0
+    event_type: bonus_share,cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "10送2派2元"
+  - ticker: ABC
+    code: "601288"
+    ex_date: "2021-06-17"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.1851
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "农业银行 cash dividend"
+  - ticker: SINOPEC
+    code: "600028"
+    ex_date: "2021-06-17"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.13
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "中国石化 cash dividend"
+  - ticker: LONGI
+    code: "601012"
+    ex_date: "2021-06-23"
+    share_multiplier: 1.4
+    cash_dividend_per_share: 0.25
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.4
+    event_type: transfer,cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "10转4派2.5元"
+  - ticker: CIB
+    code: "601166"
+    ex_date: "2021-06-29"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.802
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "兴业银行 cash dividend"
+  - ticker: CATL
+    code: "300750"
+    ex_date: "2021-07-05"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.24
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "宁德时代 cash dividend"
+  - ticker: FJ
+    code: "600809"
+    ex_date: "2021-07-05"
+    share_multiplier: 1.4
+    cash_dividend_per_share: 0.2
+    bonus_share_ratio: 0.4
+    transfer_share_ratio: 0.0
+    event_type: bonus_share,cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "10送4派2元"
+  - ticker: LUXSHARE
+    code: "2475"
+    ex_date: "2021-07-08"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.11
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "立讯精密 cash dividend"
+  - ticker: NAURA
+    code: "2371"
+    ex_date: "2021-07-09"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.109
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "北方华创 cash dividend"
+  - ticker: WLY
+    code: "858"
+    ex_date: "2021-07-09"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 2.58
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "五粮液 cash dividend"
+  - ticker: ZIJIN
+    code: "601899"
+    ex_date: "2021-07-09"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.12
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "紫金矿业 cash dividend"
+  - ticker: CSEC
+    code: "601088"
+    ex_date: "2021-07-12"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 1.81
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "10派18.1元"
+  - ticker: CMB
+    code: "600036"
+    ex_date: "2021-07-13"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 1.253
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "招商银行 cash dividend"
+  - ticker: COSCO
+    code: "601919"
+    ex_date: "2021-07-14"
+    share_multiplier: 1.3
+    cash_dividend_per_share: 0.0
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.3
+    event_type: transfer
+    source: akshare_eastmoney
+    confidence: high
+    description: "10转3"
+  - ticker: YANGTZE
+    code: "600900"
+    ex_date: "2021-07-16"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.7
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "长江电力 cash dividend"
+  - ticker: BYD
+    code: "2594"
+    ex_date: "2021-08-06"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.148
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "比亚迪 cash dividend"
+  - ticker: CITICS
+    code: "600030"
+    ex_date: "2021-08-20"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.4
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "中信证券 cash dividend"
+  - ticker: LZJ
+    code: "000568"
+    ex_date: "2021-08-20"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 2.051
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "10派20.51元"
+  - ticker: GREE
+    code: "651"
+    ex_date: "2021-08-23"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 3.0
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "格力电器 cash dividend"
+  - ticker: VANKE
+    code: "2"
+    ex_date: "2021-08-25"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 1.25
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "万科A cash dividend"
+  - ticker: SINOPEC
+    code: "600028"
+    ex_date: "2021-09-17"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.16
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "中国石化 cash dividend"
+  - ticker: PINGAN
+    code: "601318"
+    ex_date: "2021-10-25"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.88
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "中国平安 cash dividend"
+  - ticker: GREE
+    code: "651"
+    ex_date: "2022-04-08"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 1.0
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "格力电器 cash dividend"
+  - ticker: MINDRAY
+    code: "300760"
+    ex_date: "2022-05-19"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 3.5
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "迈瑞医疗 cash dividend"
+  - ticker: HIK
+    code: "2415"
+    ex_date: "2022-05-26"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.9
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "海康威视 cash dividend"
+  - ticker: BOE
+    code: "725"
+    ex_date: "2022-05-30"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.21
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "京东方A cash dividend"
+  - ticker: MIDEA
+    code: "333"
+    ex_date: "2022-06-02"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 1.7009
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "美的集团 cash dividend"
+  - ticker: LONGI
+    code: "601012"
+    ex_date: "2022-06-06"
+    share_multiplier: 1.4
+    cash_dividend_per_share: 0.26
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.4
+    event_type: transfer,cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "10转4派2.6元"
+  - ticker: MUYUAN
+    code: "2714"
+    ex_date: "2022-06-09"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.248
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "牧原股份 cash dividend"
+  - ticker: SINOPEC
+    code: "600028"
+    ex_date: "2022-06-10"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.31
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "中国石化 cash dividend"
+  - ticker: ZIJIN
+    code: "601899"
+    ex_date: "2022-06-10"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.2
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "紫金矿业 cash dividend"
+  - ticker: IFLYTEK
+    code: "2230"
+    ex_date: "2022-06-13"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.1
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "科大讯飞 cash dividend"
+  - ticker: SFEX
+    code: "2352"
+    ex_date: "2022-06-15"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.18
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "顺丰控股 cash dividend"
+  - ticker: CIB
+    code: "601166"
+    ex_date: "2022-06-16"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 1.035
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "兴业银行 cash dividend"
+  - ticker: PINGAN
+    code: "601318"
+    ex_date: "2022-06-20"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 1.5
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "中国平安 cash dividend"
+  - ticker: COSCO
+    code: "601919"
+    ex_date: "2022-06-21"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.87
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "中远海控 cash dividend"
+  - ticker: FJ
+    code: "600809"
+    ex_date: "2022-06-28"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 1.8
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "山西汾酒 cash dividend"
+  - ticker: WLY
+    code: "858"
+    ex_date: "2022-06-29"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 3.023
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "五粮液 cash dividend"
+  - ticker: HENGRUI
+    code: "600276"
+    ex_date: "2022-07-05"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.16
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "恒瑞医药 cash dividend"
+  - ticker: CSEC
+    code: "601088"
+    ex_date: "2022-07-11"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 2.54
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "中国神华 cash dividend"
+  - ticker: LUXSHARE
+    code: "2475"
+    ex_date: "2022-07-13"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.11
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "立讯精密 cash dividend"
+  - ticker: NAURA
+    code: "2371"
+    ex_date: "2022-07-13"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.205
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "北方华创 cash dividend"
+  - ticker: ABC
+    code: "601288"
+    ex_date: "2022-07-15"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.2068
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "农业银行 cash dividend"
+  - ticker: CMB
+    code: "600036"
+    ex_date: "2022-07-15"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 1.522
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "招商银行 cash dividend"
+  - ticker: YANGTZE
+    code: "600900"
+    ex_date: "2022-07-21"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.8153
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "长江电力 cash dividend"
+  - ticker: PAB
+    code: "1"
+    ex_date: "2022-07-22"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.228
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "平安银行 cash dividend"
+  - ticker: BYD
+    code: "2594"
+    ex_date: "2022-07-29"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.105
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "比亚迪 cash dividend"
+  - ticker: GREE
+    code: "651"
+    ex_date: "2022-08-05"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 2.0
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "格力电器 cash dividend"
+  - ticker: VANKE
+    code: "2"
+    ex_date: "2022-08-25"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.9761
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "万科A cash dividend"
+  - ticker: CITICS
+    code: "600030"
+    ex_date: "2022-08-26"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.54
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "中信证券 cash dividend"
+  - ticker: LZJ
+    code: "568"
+    ex_date: "2022-08-26"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 3.244
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "泸州老窖 cash dividend"
+  - ticker: SINOPEC
+    code: "600028"
+    ex_date: "2022-09-19"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.16
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "中国石化 cash dividend"
+  - ticker: CATL
+    code: "300750"
+    ex_date: "2022-09-28"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.6528
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "宁德时代 cash dividend"
+  - ticker: PINGAN
+    code: "601318"
+    ex_date: "2022-10-20"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 0.92
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "中国平安 cash dividend"
+  - ticker: COSCO
+    code: "601919"
+    ex_date: "2022-12-14"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 2.01
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "10派20.1元"
+  - ticker: CATL
+    code: "300750"
+    ex_date: "2023-04-26"
+    share_multiplier: 1.8
+    cash_dividend_per_share: 2.52
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.8
+    event_type: transfer,cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "10转8派25.2元"
+  - ticker: COSCO
+    code: "601919"
+    ex_date: "2023-06-28"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 1.39
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "10派13.9元"
+  - ticker: NAURA
+    code: "002371"
+    ex_date: "2025-07-03"
+    share_multiplier: 1.35
+    cash_dividend_per_share: 1.06
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.35
+    event_type: transfer,cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "10转3.5派10.6元 (官方)"
+    notes: "official; prev qfq-derived mult=1.353239 absorbed ~1.06 cash"
+  - ticker: CSEC
+    code: "601088"
+    ex_date: "2025-07-07"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 2.26
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "10派22.6元"
+  - ticker: BYD
+    code: "002594"
+    ex_date: "2025-07-29"
+    share_multiplier: 3.0
+    cash_dividend_per_share: 3.974
+    bonus_share_ratio: 0.8
+    transfer_share_ratio: 1.2
+    event_type: combo
+    source: akshare_eastmoney
+    confidence: high
+    description: "10送8转12派39.74元 (官方)"
+    notes: "official; prev qfq-derived mult=3.035762 absorbed ~3.974 cash"
+  - ticker: GREE
+    code: "000651"
+    ex_date: "2025-08-29"
+    share_multiplier: 1.0
+    cash_dividend_per_share: 2.0
+    bonus_share_ratio: 0.0
+    transfer_share_ratio: 0.0
+    event_type: cash_div
+    source: akshare_eastmoney
+    confidence: high
+    description: "10派20元"

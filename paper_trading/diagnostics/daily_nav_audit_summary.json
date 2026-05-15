@@ -1,0 +1,221 @@
+{
+  "audit_metadata": {
+    "auditor": "Agent C",
+    "task": "K4 Baseline Stability Audit - NAV/Equity/Drawdown Comparison",
+    "date": "2026-05-14",
+    "scripts_compared": ["paper_year_replay.py", "simulate.py"],
+    "constraints": [
+      "NO source code modification",
+      "NO refactoring",
+      "NO optimizer changes",
+      "NO dynamic_pool",
+      "NO --fetch"
+    ]
+  },
+  "run_results": {
+    "paper_year_replay": {
+      "status": "success",
+      "window": "2024-01-01 to 2024-06-30",
+      "parameters": {
+        "kmax": 4,
+        "capital": 500000,
+        "valuation_mode": "adjusted",
+        "execution_price": "close",
+        "stop_loss": null
+      },
+      "metrics": {
+        "initial_capital": 500000.0,
+        "final_equity": 549375.06,
+        "total_return": 0.0988,
+        "cagr": 0.2073,
+        "max_drawdown_monthly": 0.0175,
+        "annualized_volatility": 0.0883,
+        "sharpe_ratio": 2.2159,
+        "total_trades": 21,
+        "total_cost": 2837.94,
+        "n_rebalances": 6,
+        "n_feasible": 6,
+        "n_infeasible": 0,
+        "equity_series_length": 7,
+        "monthly_returns": [-0.001816, -0.015744, 0.052762, 0.003309, 0.02523, 0.034119]
+      },
+      "output_files": [
+        "paper_trading/diagnostics/nav_audit/year_replay_2024-01-01_2024-06-30_adjusted_none_close_ns_k4.csv",
+        "paper_trading/diagnostics/nav_audit/year_replay_2024-01-01_2024-06-30_adjusted_none_close_ns_k4_trades.csv",
+        "paper_trading/diagnostics/nav_audit/year_replay_2024-01-01_2024-06-30_adjusted_none_close_ns_k4_snapshot.json"
+      ]
+    },
+    "simulate": {
+      "status": "crashed",
+      "window_attempted": "2024-01-01, 120 trading days",
+      "parameters_attempted": {
+        "kmax": 4,
+        "capital": 500000,
+        "trade_days": 120
+      },
+      "error": {
+        "type": "UnboundLocalError",
+        "message": "cannot access local variable 'date_strs' where it is not associated with a value",
+        "location": "simulate.py line 84",
+        "root_cause": "date_strs referenced at line 84 but defined at line 100. _load_ohlcv_for_simulation() accepts date_strs parameter but never uses it.",
+        "blocker": true
+      }
+    }
+  },
+  "comparison_matrix": {
+    "rebalance_frequency": {
+      "paper_year_replay": "monthly (first trading day of each month)",
+      "simulate": "every ~20 trading days + drift-triggered (adaptive)",
+      "divergence_risk": "medium"
+    },
+    "nav_calculation_frequency": {
+      "paper_year_replay": "monthly (only at rebalance dates, 7 points in 6 months)",
+      "simulate": "daily (every trading day, ~120 points in 6 months)",
+      "divergence_risk": "critical"
+    },
+    "execution_price": {
+      "paper_year_replay": "configurable: close (default) / next_open / vwap",
+      "simulate": "hardcoded cascade: next_open > next_close > prev_close",
+      "divergence_risk": "medium"
+    },
+    "t_plus_one": {
+      "paper_year_replay": "no (close execution = same day)",
+      "simulate": "yes (shares locked until next trading day)",
+      "divergence_risk": "medium"
+    },
+    "cash_handling": {
+      "paper_year_replay": "no interest; cash dividends from corp_actions.yaml",
+      "simulate": "no interest; no dividends",
+      "divergence_risk": "high"
+    },
+    "transaction_cost": {
+      "both": "identical (AShareCostModel from src/cost_model.py)",
+      "divergence_risk": "none"
+    },
+    "corporate_actions": {
+      "paper_year_replay": "yes (70 events from corporate_actions.yaml: share splits, dividends)",
+      "simulate": "no",
+      "divergence_risk": "critical"
+    },
+    "stop_loss": {
+      "paper_year_replay": "yes (optional: single-stock + portfolio-level, monthly check)",
+      "simulate": "no",
+      "divergence_risk": "high"
+    },
+    "drawdown_calculation": {
+      "paper_year_replay": "monthly snapshots (underestimates intra-month DD)",
+      "simulate": "daily NAV (true path-dependent drawdown)",
+      "divergence_risk": "critical"
+    },
+    "integer_lots": {
+      "both": "yes (LOT_SIZE=100, integer multiples only)",
+      "divergence_risk": "none"
+    },
+    "data_source_ohlcv": {
+      "paper_year_replay": "data/normalized/daily_ohlcv_raw.csv",
+      "simulate": "fetched_ohlcv.csv (different format)",
+      "divergence_risk": "medium"
+    },
+    "liquidity_constraints": {
+      "paper_year_replay": "no",
+      "simulate": "yes (max_participation_rate, limit_thresholds, volume checks)",
+      "divergence_risk": "medium"
+    }
+  },
+  "key_findings": {
+    "daily_path_drawdown_underestimated": {
+      "answer": true,
+      "severity": "critical",
+      "explanation": "paper_year_replay.py computes drawdown from monthly equity snapshots only. Any drawdown that occurs and fully recovers within a calendar month is invisible. For example, a 15% intra-month trough that recovers to -1% by month-end would show as -1% drawdown instead of -15%.",
+      "example": "Day 1: NAV=500k, Day 8: NAV=430k (-14%), Day 22: NAV=505k (+1%). Paper replay DD=0%. True DD=14.9%."
+    },
+    "simulate_closer_to_reality": {
+      "answer": true,
+      "qualification": "simulate.py is closer to reality for daily NAV tracking, T+1 execution, price limit checks, and liquidity constraints. However, it lags behind in corporate actions (no dividends, no share splits) which systematically understates returns, especially for dividend-paying stocks.",
+      "bug_blocker": "simulate.py has a blocking bug (UnboundLocalError at line 84) that prevents it from running."
+    },
+    "direct_comparison_valid": {
+      "answer": false,
+      "reasons": [
+        "Different NAV frequency (monthly vs daily) produces incomparable drawdown/volatility",
+        "Different execution price defaults (close vs next_open) produce different entry/exit prices",
+        "Corporate actions in paper_replay inflate returns relative to simulate.py",
+        "Different rebalance trigger logic (fixed monthly vs drift-adaptive)",
+        "Different OHLCV data sources"
+      ],
+      "required_adjustments": [
+        "Fix simulate.py UnboundLocalError bug (line 84)",
+        "Run paper_replay with --valuation-mode raw --execution-price next_open",
+        "Add daily NAV tracking to paper_replay (currently only monthly)",
+        "Unify OHLCV data source",
+        "Align KMAX, candidates, and config"
+      ]
+    },
+    "nav_unification_recommended": {
+      "answer": true,
+      "urgency": "high",
+      "reasons": [
+        "K4 vs K5 drawdown comparison is unreliable if drawdown is sampled monthly",
+        "Strategy diagnostics module depends on accurate risk metrics",
+        "V-shaped market crashes (e.g., COVID March 2020) could be entirely missed between month-ends"
+      ]
+    }
+  },
+  "recommendations": {
+    "immediate": [
+      {
+        "priority": "critical",
+        "action": "Fix simulate.py line 84 UnboundLocalError (move OHLCV loading after date_strs definition, lines 99-100)",
+        "effort": "1 line move"
+      },
+      {
+        "priority": "high",
+        "action": "Add daily NAV tracking to YearReplay class in paper_year_replay.py",
+        "effort": "~30 lines: daily loop after rebalance to mark NAV without trading"
+      },
+      {
+        "priority": "high",
+        "action": "Document that paper_year_replay drawdown is 'month-end sampled' not 'path dependent'",
+        "effort": "docstring update"
+      }
+    ],
+    "short_term": [
+      {
+        "priority": "high",
+        "action": "Cross-validate with paper_replay --execution-price next_open --valuation-mode raw vs fixed simulate.py",
+        "effort": "2 runs"
+      },
+      {
+        "priority": "medium",
+        "action": "Unify OHLCV data source (both scripts use data/normalized/daily_ohlcv_qfq.csv)",
+        "effort": "~10 lines in simulate.py"
+      },
+      {
+        "priority": "medium",
+        "action": "Add corporate action handling to simulate.py",
+        "effort": "~50 lines"
+      }
+    ],
+    "long_term": [
+      {
+        "priority": "low",
+        "action": "Create shared DailyPortfolioTracker class used by both scripts",
+        "effort": "design + ~200 lines"
+      },
+      {
+        "priority": "low",
+        "action": "Reconcile compute_max_drawdown sign conventions (positive vs negative)",
+        "effort": "trivial"
+      }
+    ]
+  },
+  "bugs_found": [
+    {
+      "script": "simulate.py",
+      "line": 84,
+      "type": "UnboundLocalError",
+      "description": "date_strs variable referenced before assignment. _load_ohlcv_for_simulation() accepts date_strs but never uses it.",
+      "severity": "blocker"
+    }
+  ]
+}

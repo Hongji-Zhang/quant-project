@@ -1,0 +1,9 @@
+date,replay_equity,simulate_nav,delta_replay_minus_simulate,replay_event,simulate_event
+2024-01-02,500000.00,500000.00,0.00,initial,initial
+2024-01-02,499092.13,500000.00,-907.87,exec_1_buy_4,no_trade
+2024-02-01,491234.38,500000.00,-8765.62,exec_2_buy_2_sell_4,no_trade
+2024-03-01,517153.00,500000.00,17153.00,exec_3_buy_1_sell_2,no_trade
+2024-04-01,518864.29,500000.00,18864.29,exec_4_buy_4_sell_1,no_trade
+2024-05-06,531955.29,500000.00,31955.29,exec_5_no_change,no_trade
+2024-06-03,550105.06,500000.00,50105.06,exec_6_buy_1_sell_2,no_trade
+2024-06-28,549375.06,500000.00,49375.06,end_of_period_mark,no_trade

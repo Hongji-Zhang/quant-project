@@ -1,0 +1,6 @@
+﻿factor_name,rebalance_date,forward_start,forward_end,rebalance_index,ic,ic_mean,ic_std,icir_raw,icir_clipped,factor_weight,factor_valid,n_assets,n_valid_periods,method_used,fallback_reason,warning
+动量(MOM),,,,,,,,,,0.2,True,15,0,equal,n_assets (15) < min_assets_for_ic (20),
+波动率(VOL),,,,,,,,,,0.2,True,15,0,equal,n_assets (15) < min_assets_for_ic (20),
+价值(VAL),,,,,,,,,,0.2,True,15,0,equal,n_assets (15) < min_assets_for_ic (20),
+质量(QUAL),,,,,,,,,,0.2,True,15,0,equal,n_assets (15) < min_assets_for_ic (20),
+市值(SIZE),,,,,,,,,,0.2,True,15,0,equal,n_assets (15) < min_assets_for_ic (20),
